@@ -1,0 +1,188 @@
+
+html, body {
+  scroll-behavior: smooth;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body, .navbar, .card, .btn, footer {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+section {
+  padding-top: 80px;
+  padding-bottom: 60px;
+}
+.logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 10px;
+}
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.nav-link {
+  font-weight: 500;
+  margin-left: 10px;
+}
+.nav-link:hover {
+  color: #ffc107 !important; 
+}
+
+header {
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+  position: relative;
+  overflow: hidden;
+}
+header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.1'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  z-index: 0;
+}
+header .container {
+  position: relative;
+  z-index: 1;
+}
+.hero-logo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 30px;
+  display: block;
+  border: 5px solid rgba(255, 255, 255, 0.3);
+}
+header h1 {
+  font-size: 3rem;
+}
+header p.lead {
+  font-size: 1.25rem;
+  margin-top: 15px;
+}
+#about p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+.card {
+  border: none;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+.card img {
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  height: 200px;
+  object-fit: cover;
+}
+.card-title {
+  font-weight: bold;
+}
+.card-text {
+  font-size: 0.95rem;
+  color: #555;
+}
+#skills {
+  text-align: center;
+}
+.skill-item {
+  width: 100%;
+}
+.progress {
+  height: 10px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.2);
+}
+.progress-bar {
+  height: 100%;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #0db112, #6ea8fe);
+  transition: width 1s ease;
+}
+#skills .col-md-5 {
+  max-width: 450px;          
+  text-align: left;         
+}
+#skills .row {
+  text-align: left;
+}
+[data-bs-theme="dark"] .progress {
+  background: #2e2e2e;
+}
+form .form-control {
+  border-radius: 8px;
+  padding: 10px;
+}
+
+form button {
+  border-radius: 8px;
+  font-weight: bold;
+}
+footer {
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+.social-links a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.social-links a:hover {
+  color: #ffc107 !important;
+}
+[data-bs-theme="dark"] body {
+  background-color: #121212;
+  color: #f5f5f5;
+}
+[data-bs-theme="dark"] .navbar {
+  background-color: #212529 !important;
+}
+[data-bs-theme="dark"] .card {
+  background-color: #1e1e1e;
+  color: #f5f5f5;
+}
+
+[data-bs-theme="dark"] .card-text {
+  color: #ccc;
+}
+[data-bs-theme="dark"] footer {
+  background-color: #212529;
+  color: #f5f5f5;
+}
+[data-bs-theme="dark"] .btn-primary {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+[data-bs-theme="dark"] .btn-outline-light {
+  border-color: #f5f5f5;
+  color: #f5f5f5;
+}
+[data-bs-theme="dark"] .skill-icon {
+  color: #6ea8fe;
+}
+[data-bs-theme="dark"] .bg-light {
+  background-color: #2d2d2d !important;
+}
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+  .hero-logo {
+    width: 120px;
+    height: 120px;
+  }
+  .skill-icon {
+    font-size: 2rem;
+  }
+}
